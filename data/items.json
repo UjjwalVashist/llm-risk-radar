@@ -1,5 +1,288 @@
 [
  {
+  "title": "Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents",
+  "link": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
+  "source": "Help Net Security",
+  "published": "2026-11-30",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Wohl wegen KI: Japan leidet unter Flut an erfolgreichen Cyberangriffen",
+  "link": "https://www.heise.de/news/Wohl-wegen-KI-Japan-leidet-unter-Flut-an-erfolgreichen-Cyberangriffen-11542420.html",
+  "source": "heise Security",
+  "published": "2026-11-30",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Why the current security turmoil is CISOs’ best opportunity in years",
+  "link": "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/",
+  "source": "Help Net Security",
+  "published": "2026-11-30",
+  "category": "LLM03",
+  "matched": [
+   "supply chain"
+  ]
+ },
+ {
+  "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+  "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+  "source": "The Hacker News",
+  "published": "2026-11-30",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Nordkorea: ChatGPT-ähnlicher KI-Assistent warnt vor unerlaubten Fragen",
+  "link": "https://www.golem.de/news/nordkorea-chatgpt-aehnlicher-ki-assistent-warnt-vor-unerlaubten-fragen-2611-215795.html",
+  "source": "golem.de Security",
+  "published": "2026-11-30",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+  "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+  "source": "The Hacker News",
+  "published": "2026-11-30",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Linux kernel rewrites its security bug reporting rules",
+  "link": "https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/",
+  "source": "Help Net Security",
+  "published": "2026-11-30",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "KI und Kryptografie: Gerüchte um bevorstehende Bekanntgabe eines Durchbruchs",
+  "link": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html",
+  "source": "heise Security",
+  "published": "2026-11-30",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+  "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+  "source": "The Hacker News",
+  "published": "2026-11-30",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+  "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+  "source": "BleepingComputer",
+  "published": "2026-11-30",
+  "category": "LLM07",
+  "matched": [
+   "secrets",
+   "credentials"
+  ]
+ },
+ {
+  "title": "AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs",
+  "link": "https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/",
+  "source": "Help Net Security",
+  "published": "2026-11-30",
+  "category": "LLM06",
+  "matched": [
+   "agent",
+   "agents"
+  ]
+ },
+ {
+  "title": "AI agents can cut security corners—and you wouldn’t even notice",
+  "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+  "source": "BleepingComputer",
+  "published": "2026-11-30",
+  "category": "LLM06",
+  "matched": [
+   "agents"
+  ]
+ },
+ {
+  "title": "(g+) Security: Kann KI Verschlüsselung knacken?",
+  "link": "https://www.golem.de/news/security-kann-ki-verschluesselung-knacken-2611-215827.html",
+  "source": "golem.de Security",
+  "published": "2026-11-30",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+  "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "source": "Simon Willison (prompt injection)",
+  "published": "2026-11-29",
+  "category": "LLM06",
+  "matched": [
+   "agents"
+  ]
+ },
+ {
+  "title": "Kryptografie: KI-Labore sollen brisanten Durchbruch zurückhalten",
+  "link": "https://www.golem.de/news/kryptografie-ki-labore-sollen-brisanten-durchbruch-zurueckhalten-2611-215780.html",
+  "source": "golem.de Security",
+  "published": "2026-11-28",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+  "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+  "source": "The Hacker News",
+  "published": "2026-11-27",
+  "category": "LLM06",
+  "matched": [
+   "agents"
+  ]
+ },
+ {
+  "title": "Signal blockiert Screenshots: Widerstand gegen KI-Überwachung im Betriebssystem",
+  "link": "https://www.heise.de/news/KI-Agenten-im-Betriebssystem-Datenschuetzer-schlagen-Alarm-wegen-Ueberwachung-11541373.html",
+  "source": "heise Security",
+  "published": "2026-11-27",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
+  "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
+  "source": "The Hacker News",
+  "published": "2026-11-27",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "BSI schlägt Alarm: Durch KI droht eine \"Lawine neuer Cyberangriffe\"",
+  "link": "https://www.golem.de/news/agentische-ki-bsi-chefin-warnt-vor-cyberangriffen-zum-schnaeppchenpreis-2611-215726.html",
+  "source": "golem.de Security",
+  "published": "2026-11-27",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "AI-Supply-Chain: Günstige Inferenzangebote greifen Secrets ab",
+  "link": "https://www.heise.de/news/AI-Supply-Chain-Guenstige-Inferenzangebote-greifen-Secrets-ab-11540914.html",
+  "source": "heise Security",
+  "published": "2026-11-27",
+  "category": "LLM07",
+  "matched": [
+   "secrets"
+  ]
+ },
+ {
+  "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+  "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+  "source": "The Hacker News",
+  "published": "2026-11-26",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Offensive agentische KI verschärft Bedrohungslage",
+  "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261126_agentische-KI.html",
+  "source": "BSI Presse",
+  "published": "2026-11-26",
+  "category": "LLM06",
+  "matched": [
+   "agentic"
+  ]
+ },
+ {
+  "title": "Autonome KI-Angriffe: BSI warnt vor Bedrohung durch AOF",
+  "link": "https://www.heise.de/news/Kuenstliche-Intelligenz-als-Angreifer-Eine-neue-Aera-hat-begonnen-11539545.html",
+  "source": "heise Security",
+  "published": "2026-11-26",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Auch in Deutschland: 22 Organisationen über Check-Point-Server gehackt",
+  "link": "https://www.golem.de/news/auch-in-deutschland-22-organisationen-ueber-check-point-server-gehackt-2611-215682.html",
+  "source": "golem.de Security",
+  "published": "2026-11-26",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+  "source": "Microsoft Security Blog",
+  "published": "2026-11-25",
+  "category": "LLM06",
+  "matched": [
+   "agentic"
+  ]
+ },
+ {
+  "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+  "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
+  "source": "The Hacker News",
+  "published": "2026-11-25",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
+  "link": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
+  "source": "The Hacker News",
+  "published": "2026-11-25",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Anzeige: Was die IT vor dem Start von Microsoft 365 Copilot klärt",
+  "link": "https://www.golem.de/news/anzeige-was-die-it-vor-dem-start-von-microsoft-365-copilot-klaert-2611-215615.html",
+  "source": "golem.de Security",
+  "published": "2026-11-25",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Anzeige: Microsoft 365 einrichten, verwalten und absichern",
+  "link": "https://www.golem.de/news/anzeige-microsoft-365-einrichten-verwalten-und-absichern-2611-215613.html",
+  "source": "golem.de Security",
+  "published": "2026-11-25",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
+  "link": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
+  "source": "The Hacker News",
+  "published": "2026-11-24",
+  "category": "LLM06",
+  "matched": [
+   "agents"
+  ]
+ },
+ {
+  "title": "KI-gestützter Angriff: EU-Kommission bestätigt Datendiebstahl",
+  "link": "https://www.golem.de/news/ki-gestuetzter-angriff-eu-kommission-bestaetigt-datendiebstahl-2611-215598.html",
+  "source": "golem.de Security",
+  "published": "2026-11-24",
+  "category": "LLM02",
+  "matched": [
+   "datenschutz",
+   "personenbezogene"
+  ]
+ },
+ {
+  "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
+  "link": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
+  "source": "The Hacker News",
+  "published": "2026-11-24",
+  "category": "LLM06",
+  "matched": [
+   "agents"
+  ]
+ },
+ {
   "title": "Zahlreiche Sicherheitslücken betreffen Komponenten des Java-Ökosystems Spring",
   "link": "https://www.heise.de/news/Zahlreiche-Sicherheitsluecken-betreffen-Komponenten-des-Java-Oekosystems-Spring-11534890.html",
   "source": "heise Security",
@@ -2825,16 +3108,6 @@
    "agent",
    "agents",
    "agentic"
-  ]
- },
- {
-  "title": "Hackers Simply Asked Meta AI to Give Them Access to High-Profile Instagram Accounts. It Worked",
-  "link": "https://simonwillison.net/2026/Jun/1/hackers-simply-asked-meta-ai/",
-  "source": "Simon Willison (prompt injection)",
-  "published": "2026-06-01",
-  "category": "LLM01",
-  "matched": [
-   "prompt-injection"
   ]
  }
 ]
