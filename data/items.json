@@ -1,5 +1,502 @@
 [
  {
+  "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+  "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+  "source": "The Hacker News",
+  "published": "2026-12-07",
+  "category": "LLM06",
+  "matched": [
+   "mcp"
+  ]
+ },
+ {
+  "title": "US-Geheimdienst: NSA will KI-gestützte Kryptografieforschung einschränken",
+  "link": "https://www.golem.de/news/us-geheimdienst-nsa-will-ki-gestuetzte-kryptografieforschung-einschraenken-2612-216077.html",
+  "source": "golem.de Security",
+  "published": "2026-12-07",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+  "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+  "source": "The Hacker News",
+  "published": "2026-12-07",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Saviynt brings AI agent authorization to existing enterprise gateways",
+  "link": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
+  "source": "Help Net Security",
+  "published": "2026-12-07",
+  "category": "LLM06",
+  "matched": [
+   "agent",
+   "agents"
+  ]
+ },
+ {
+  "title": "Opal Zero adds a kill switch to pause AI agents across the organization",
+  "link": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
+  "source": "Help Net Security",
+  "published": "2026-12-07",
+  "category": "LLM06",
+  "matched": [
+   "agent",
+   "agents",
+   "tool call"
+  ]
+ },
+ {
+  "title": "Netwrix 1Secure maps the identities and credentials behind AI agents",
+  "link": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
+  "source": "Help Net Security",
+  "published": "2026-12-07",
+  "category": "LLM06",
+  "matched": [
+   "agent",
+   "agents",
+   "agentic"
+  ]
+ },
+ {
+  "title": "Künstliche Intelligenz: Metas KI-Assistent Muse in Deutschland gestartet",
+  "link": "https://www.golem.de/news/kuenstliche-intelligenz-metas-ki-assistent-muse-in-deutschland-gestartet-2612-216095.html",
+  "source": "golem.de Security",
+  "published": "2026-12-07",
+  "category": "LLM02",
+  "matched": [
+   "datenschutz"
+  ]
+ },
+ {
+  "title": "KI-Security: „Die Schwachstellen sind nicht neu – neu ist die Geschwindigkeit“",
+  "link": "https://www.heise.de/hintergrund/KI-Security-Die-Schwachstellen-sind-nicht-neu-neu-ist-die-Geschwindigkeit-11552179.html",
+  "source": "heise Security",
+  "published": "2026-12-07",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "KI und Kryptografie: OpenAI und Anthropic äußern sich – nebulös",
+  "link": "https://www.heise.de/news/KI-und-Kryptografie-OpenAI-und-Anthropic-aeussern-sich-nebuloes-11551086.html",
+  "source": "heise Security",
+  "published": "2026-12-07",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Google previews a tool to catch AI assistants running up your bills",
+  "link": "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/",
+  "source": "Help Net Security",
+  "published": "2026-12-07",
+  "category": "LLM06",
+  "matched": [
+   "agent"
+  ]
+ },
+ {
+  "title": "Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China",
+  "link": "https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html",
+  "source": "golem.de Security",
+  "published": "2026-12-07",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+  "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+  "source": "The Hacker News",
+  "published": "2026-12-07",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
+  "link": "https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/",
+  "source": "Help Net Security",
+  "published": "2026-12-07",
+  "category": "LLM06",
+  "matched": [
+   "agent",
+   "agents"
+  ]
+ },
+ {
+  "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+  "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+  "source": "The Hacker News",
+  "published": "2026-12-07",
+  "category": "LLM07",
+  "matched": [
+   "secrets"
+  ]
+ },
+ {
+  "title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed",
+  "link": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+  "source": "Help Net Security",
+  "published": "2026-12-07",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "40C3-Fahrplan online: Über 200 Vorträge vom WLAN-Treiber bis zur Stickerei",
+  "link": "https://www.heise.de/news/40C3-Fahrplan-online-Ueber-200-Vortraege-vom-WLAN-Treiber-bis-zur-Stickerei-11551969.html",
+  "source": "heise Security",
+  "published": "2026-12-07",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "FBI urges automated defenses against AI-powered cyberattacks",
+  "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-06",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+  "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+  "source": "BleepingComputer",
+  "published": "2026-12-06",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "The State of Cybersecurity in the Age of AI",
+  "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+  "source": "The Hacker News",
+  "published": "2026-12-05",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+  "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+  "source": "The Hacker News",
+  "published": "2026-12-05",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Kryptografie: Anthropic und OpenAI finden Lücken in Verschlüsselung",
+  "link": "https://www.golem.de/news/kryptografie-anthropic-und-openai-finden-luecken-in-verschluesselung-2612-216052.html",
+  "source": "golem.de Security",
+  "published": "2026-12-05",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+  "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+  "source": "The Hacker News",
+  "published": "2026-12-05",
+  "category": "LLM06",
+  "matched": [
+   "autonomous"
+  ]
+ },
+ {
+  "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+  "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+  "source": "BleepingComputer",
+  "published": "2026-12-05",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "KI-Forschung an Kryptografie: NSA hat OpenAI und Anthropic um Pause gebeten",
+  "link": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html",
+  "source": "heise Security",
+  "published": "2026-12-04",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Cyberangriffe: Britischer KI-Minister schlägt Zweitkonto vor",
+  "link": "https://www.golem.de/news/cyberangriffe-britischer-ki-minister-schlaegt-zweitkonto-vor-2612-216031.html",
+  "source": "golem.de Security",
+  "published": "2026-12-04",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Bankenverband warnt: KI macht Betrüger schneller",
+  "link": "https://www.heise.de/news/Bankenverband-warnt-KI-macht-Betrueger-schneller-11548782.html",
+  "source": "heise Security",
+  "published": "2026-12-04",
+  "category": "LLM09",
+  "matched": [
+   "betrug"
+  ]
+ },
+ {
+  "title": "Ask Me Anything am 15. Dezember: Wer bestimmt unsere digitale Zukunft? Fragt Markus Beckedahl!",
+  "link": "https://www.golem.de/news/ask-me-anything-am-15-dezember-wer-bestimmt-unsere-digitale-zukunft-fragt-markus-beckedahl-2612-215974.html",
+  "source": "golem.de Security",
+  "published": "2026-12-04",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Anzeige: Microsoft 365 Copilot sicher integrieren und administrieren",
+  "link": "https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-integrieren-und-administrieren-2612-215887.html",
+  "source": "golem.de Security",
+  "published": "2026-12-04",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Anzeige: KI-Governance: Künstliche Intelligenz kontrolliert einsetzen",
+  "link": "https://www.golem.de/news/anzeige-ki-governance-kuenstliche-intelligenz-kontrolliert-einsetzen-2612-215886.html",
+  "source": "golem.de Security",
+  "published": "2026-12-04",
+  "category": "LLM02",
+  "matched": [
+   "datenschutz"
+  ]
+ },
+ {
+  "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+  "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+  "source": "The Hacker News",
+  "published": "2026-12-04",
+  "category": "LLM06",
+  "matched": [
+   "agents"
+  ]
+ },
+ {
+  "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+  "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+  "source": "The Hacker News",
+  "published": "2026-12-04",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+  "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+  "source": "The Hacker News",
+  "published": "2026-12-03",
+  "category": "LLM07",
+  "matched": [
+   "credentials"
+  ]
+ },
+ {
+  "title": "Post-Quanten-Kryptografie: NSA drängt auf neue Verschlüsselung",
+  "link": "https://www.golem.de/news/post-quanten-kryptografie-nsa-draengt-auf-neue-verschluesselung-2612-215944.html",
+  "source": "golem.de Security",
+  "published": "2026-12-03",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Partnerangebot: SySS GmbH – Erebus Strike-Pentest einer Webanwendung",
+  "link": "https://www.bsi.bund.de/Webs/ACS/DE/Home/_/infos/20270228_SySS_Erebus_Strike.html",
+  "source": "BSI Allianz für Cyber-Sicherheit",
+  "published": "2026-12-03",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+  "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+  "source": "The Hacker News",
+  "published": "2026-12-03",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "KI-Angriffskampagne: Zugangsdaten von über 400 Organisationen gestohlen",
+  "link": "https://www.golem.de/news/ki-angriffskampagne-hacker-stehlen-zugangsdaten-von-ueber-400-organisationen-2612-215970.html",
+  "source": "golem.de Security",
+  "published": "2026-12-03",
+  "category": "LLM07",
+  "matched": [
+   "zugangsdaten"
+  ]
+ },
+ {
+  "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+  "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+  "source": "The Hacker News",
+  "published": "2026-12-03",
+  "category": "LLM09",
+  "matched": [
+   "phishing"
+  ]
+ },
+ {
+  "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+  "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+  "source": "The Hacker News",
+  "published": "2026-12-03",
+  "category": "LLM06",
+  "matched": [
+   "agent",
+   "mcp"
+  ]
+ },
+ {
+  "title": "BSI rät zu zügigem und konsequentem Umstieg auf quantensichere Kryptografie",
+  "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html",
+  "source": "BSI Presse",
+  "published": "2026-12-03",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+  "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+  "source": "The Hacker News",
+  "published": "2026-12-03",
+  "category": "LLM06",
+  "matched": [
+   "agent",
+   "autonomous"
+  ]
+ },
+ {
+  "title": "AWS Continuum prüft Softwarepakete und erfasst KI-Agenten",
+  "link": "https://www.heise.de/news/AWS-Continuum-prueft-Softwarepakete-und-erfasst-KI-Agenten-11548121.html",
+  "source": "heise Security",
+  "published": "2026-12-03",
+  "category": "LLM06",
+  "matched": [
+   "ki-agenten"
+  ]
+ },
+ {
+  "title": "Mittels KI-Analyse: 5.000 potenzielle Schwachstellen in der Fritzbox entdeckt",
+  "link": "https://www.golem.de/news/mittels-ki-analyse-5-000-potenzielle-schwachstellen-in-der-fritzbox-entdeckt-2612-215912.html",
+  "source": "golem.de Security",
+  "published": "2026-12-02",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+  "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+  "source": "The Hacker News",
+  "published": "2026-12-02",
+  "category": "LLM07",
+  "matched": [
+   "credentials"
+  ]
+ },
+ {
+  "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+  "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+  "source": "The Hacker News",
+  "published": "2026-12-02",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Anzeige: Ein eigenes KI-Labor für IT und Cybersecurity aufbauen",
+  "link": "https://www.golem.de/news/anzeige-ein-eigenes-ki-labor-fuer-it-und-cybersecurity-aufbauen-2612-215883.html",
+  "source": "golem.de Security",
+  "published": "2026-12-02",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Threat actors use AI-assisted framework to target Linux systems",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+  "source": "Microsoft Security Blog",
+  "published": "2026-12-01",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+  "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+  "source": "The Hacker News",
+  "published": "2026-12-01",
+  "category": "LLM03",
+  "matched": [
+   "supply chain",
+   "hugging face"
+  ]
+ },
+ {
+  "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+  "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+  "source": "The Hacker News",
+  "published": "2026-12-01",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+  "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+  "source": "The Hacker News",
+  "published": "2026-12-01",
+  "category": "LLM05",
+  "matched": [
+   "run code"
+  ]
+ },
+ {
+  "title": "Entwicklungspause angekündigt: Anthropic knackt theoretisch Verschlüsselung für das Quantenzeitalter",
+  "link": "https://www.golem.de/news/entwicklungspause-angekuendigt-anthropic-knackt-verschluesselung-fuer-das-quantenzeitalter-2612-215838.html",
+  "source": "golem.de Security",
+  "published": "2026-12-01",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+  "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+  "source": "The Hacker News",
+  "published": "2026-12-01",
+  "category": "LLM07",
+  "matched": [
+   "api keys"
+  ]
+ },
+ {
+  "title": "Datenschutz: Google entkoppelt Suchverlauf und KI-Training",
+  "link": "https://www.golem.de/news/google-suchhistorie-laesst-sich-behalten-daten-werden-nicht-an-ki-training-weitergegeben-2612-215867.html",
+  "source": "golem.de Security",
+  "published": "2026-12-01",
+  "category": "LLM02",
+  "matched": [
+   "datenschutz"
+  ]
+ },
+ {
+  "title": "Answering your questions about Anthropic's lattice cryptography results",
+  "link": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+  "source": "Trail of Bits",
+  "published": "2026-12-01",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
+  "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+  "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+  "source": "The Hacker News",
+  "published": "2026-12-01",
+  "category": "LLM05",
+  "matched": [
+   "run code"
+  ]
+ },
+ {
+  "title": "A major step change in AI's offensive cyber capability demands a response",
+  "link": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+  "source": "NCSC UK",
+  "published": "2026-12-01",
+  "category": "OTHER",
+  "matched": []
+ },
+ {
   "title": "Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents",
   "link": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
   "source": "Help Net Security",
@@ -3085,29 +3582,6 @@
   "category": "LLM03",
   "matched": [
    "dependency"
-  ]
- },
- {
-  "title": "OpenAI Help: Lockdown Mode",
-  "link": "https://simonwillison.net/2026/Jun/5/openai-help-lockdown-mode/",
-  "source": "Simon Willison (prompt injection)",
-  "published": "2026-06-05",
-  "category": "LLM01",
-  "matched": [
-   "prompt injection",
-   "injection attack"
-  ]
- },
- {
-  "title": "The sorry state of skill distribution",
-  "link": "https://blog.trailofbits.com/2026/06/03/the-sorry-state-of-skill-distribution/",
-  "source": "Trail of Bits",
-  "published": "2026-06-03",
-  "category": "LLM06",
-  "matched": [
-   "agent",
-   "agents",
-   "agentic"
   ]
  }
 ]
